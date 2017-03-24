@@ -36,7 +36,8 @@ Welcome to the tue wiki!
 
 + if you do not have the branch in your local repo: first fetch from remote remote_branch to your local_branch (this will be created); then use checkout to bring from remote_branch to local_branch of the same name (preferably) 
 
-> git fetch remote rbranch:lbranch
+> git fetch remote branch:lbranch
+
 > git checkout lbranch
 
 + push to a specific branch on the remote. current branch will be pushed to remote branch of same name.
